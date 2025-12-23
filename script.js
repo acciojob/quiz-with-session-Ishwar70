@@ -6,7 +6,7 @@ const questions = [
   { question: "What is the capital of France?", choices: ["Paris", "London", "Berlin", "Madrid"], answer: "Paris" },
   { question: "What is the highest mountain in the world?", choices: ["Everest", "Kilimanjaro", "Denali", "Matterhorn"], answer: "Everest" },
   { question: "What is the largest country by area?", choices: ["Russia", "China", "Canada", "United States"], answer: "Russia" },
-  { question: "Which is the largest planet in our solar system?", choices: ["Earth", "Jupiter", "Mars", "Venus"], answer: "Jupiter" },
+  { question: "Which is the largest planet in our solar system?", choices: ["Earth", "Jupiter", "Mars", "Saturn"], answer: "Jupiter" }, // fixed choices
   { question: "What is the capital of Canada?", choices: ["Toronto", "Montreal", "Vancouver", "Ottawa"], answer: "Ottawa" },
 ];
 
@@ -30,7 +30,7 @@ function renderQuestions() {
       choiceInput.value = choice;
 
       // Restore previous selection
-      if (userAnswers[i] === choice) choiceInput.checked = true;
+      if (userAnswers[i] === choice) choiceInput.checked = true; // Use property not attribute
 
       // Save to session storage on change
       choiceInput.addEventListener("change", () => {
