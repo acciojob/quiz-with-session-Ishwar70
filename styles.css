@@ -1,1 +1,23 @@
-/*  your css code here. If applicable */
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+#questions div {
+  margin-bottom: 15px;
+}
+
+input[type="radio"] {
+  margin-right: 5px;
+}
+
+#submit {
+  padding: 8px 16px;
+  margin-top: 10px;
+}
+
+#score {
+  margin-top: 20px;
+  font-weight: bold;
+  font-size: 18px;
+}
